@@ -20,7 +20,7 @@ classifiers = [
 dependencies = [
     "spacy==3.8.18",
     "presidio-analyzer==2.2.366",
-    "cryptography==50.0.1",
+    "cryptography==51.0.1",
     "pydantic==2.14.4",
     "fastapi==0.165.1",
     "uvicorn==0.55.0",
